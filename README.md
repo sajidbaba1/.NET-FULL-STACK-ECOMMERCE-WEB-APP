@@ -111,7 +111,7 @@ The backend project follows CLEAN architecture principles, ensuring separation o
 │   │   ├── types
 │   │   ├── App.tsx
 │   │   ├── index.css
-|   |   └── main.tsx
+│   |   └── main.tsx
 ├── .gitignore
 ├── package.json
 └── index.html
